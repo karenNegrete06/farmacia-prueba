@@ -1,0 +1,84 @@
+[
+  {
+    "id": 1,
+    "nombre": "Acarbosa",
+    "gramaje": "50 mg",
+    "categoria": "genericos",
+    "categoriaNombre": "Genéricos",
+    "subcategoria": "Antidiabéticos",
+    "imagen": "productos/1.webp"
+  },
+  {
+    "id": 2,
+    "nombre": "Acarbosa",
+    "gramaje": "100 mg",
+    "categoria": "genericos",
+    "categoriaNombre": "Genéricos",
+    "subcategoria": "Antidiabéticos",
+    "imagen": "productos/2.webp"
+  },
+  {
+    "id": 3,
+    "nombre": "Acemetacina",
+    "gramaje": "90 mg",
+    "categoria": "genericos",
+    "categoriaNombre": "Genéricos",
+    "subcategoria": "Antiinflamatorios",
+    "imagen": "productos/3.webp"
+  },
+  {
+    "id": 4,
+    "nombre": "RAAMCEDO (Aceclofenaco)",
+    "gramaje": "100 mg",
+    "categoria": "genericos",
+    "categoriaNombre": "Genéricos",
+    "subcategoria": "Antiinflamatorios",
+    "imagen": "productos/4.webp"
+  },
+  {
+    "id": 5,
+    "nombre": "Aciclovir AMSA",
+    "gramaje": "400 mg",
+    "categoria": "genericos",
+    "categoriaNombre": "Genéricos",
+    "subcategoria": "Antivirales",
+    "imagen": "productos/5.webp"
+  },
+  {
+    "id": 6,
+    "nombre": "Aciclovir / Lidocaína",
+    "gramaje": "5 g / 2 g / 100 mL",
+    "categoria": "genericos",
+    "categoriaNombre": "Genéricos",
+    "subcategoria": "Antivirales",
+    "imagen": "productos/6.webp"
+  },
+  {
+    "id": 7,
+    "nombre": "Aspitak-P",
+    "gramaje": "100 mg",
+    "categoria": "genericos",
+    "categoriaNombre": "Genéricos",
+    "subcategoria": "Antiagregantes plaquetarios",
+    "imagen": "productos/7.webp"
+  },
+  {
+    "id": 8,
+    "nombre": "LESACLOR (Aciclovir)",
+    "gramaje": "5%",
+    "categoria": "genericos",
+    "categoriaNombre": "Genéricos",
+    "subcategoria": "Antivirales",
+    "imagen": "productos/8.webp"
+  },
+  {
+    "id": 9,
+    "nombre": "LESACLOR (Aciclovir)",
+    "gramaje": "200 mg/5 mL",
+    "presentacion": "Suspensión, 125 mL",
+    "categoria": "genericos",
+    "categoriaNombre": "Genéricos",
+    "subcategoria": "Antivirales",
+    "imagen": "productos/9.webp"
+  }
+]
